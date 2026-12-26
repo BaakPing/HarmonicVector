@@ -1,0 +1,44 @@
+# Godot 4+ editor/import cache and exported secrets
+.godot/
+.import/
+export.cfg
+export_credentials.cfg
+*.translation
+mono_crash.*.json
+mono_crash.*.txt
+
+# Godot C# / .NET build artifacts and local caches
+.mono/
+.mono-cache/
+bin/
+obj/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userprefs
+*.csproj.lscache
+*.sln.docstates
+*.binlog
+*.nupkg
+*.snupkg
+TestResults/
+*.coverage
+*.coveragexml
+coverage*.xml
+
+# IDE and editor-local settings
+.vs/
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS generated files and temporary files
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+*.tmp
+*.temp
+*.log

@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://Era_Past/PastStage.cs" id="1_stage"]
+[ext_resource type="Script" path="res://Era_Past/PastMeasureOverlay.cs" id="2_staff"]
+[ext_resource type="Script" path="res://Era_Past/MidiInputReceiver.cs" id="3_midi"]
+
+[node name="PastStage" type="Node2D"]
+script = ExtResource("1_stage")
+
+[node name="StaffView" type="Node2D" parent="."]
+script = ExtResource("2_staff")
+
+[node name="MidiInput" type="Node" parent="."]
+script = ExtResource("3_midi")
